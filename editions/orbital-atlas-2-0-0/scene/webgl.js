@@ -86,13 +86,12 @@ export class ArchiveGL {
   constructor(canvas) {
     this.canvas=canvas;
     this.gl=canvas.getContext('webgl2',{alpha:false,antialias:false,depth:true,powerPreference:'high-performance'});
-    if(!this.gl) throw Error('Neither WebGPU nor WebGL 2 is available on this device.');
+    if(!this.gl) throw Error('This device could not start the WebGL 2 orbital view.');
     this.ready=Promise.resolve();
     this.isReady=true;
     this.lastTime=0;
     this.callbacks=new Set();
     this.textures=[];
-    this.parts=[];
     this.onFrame=this.onFrame.bind(this);
     this.onContextLost=event=>{
       event.preventDefault();
@@ -143,7 +142,6 @@ export class ArchiveGL {
     const cap=this.canvas.ownerDocument.defaultView.innerWidth<700 ? 2 : 4;
     const options=cap===2 ? [2,4] : [4,2];
     this.samples=options.find(n=>supported.includes(n)&&depthSamples.includes(n))||0;
-    this.core=new Float32Array(9);
     this.screenPixel=gl.getUniformLocation(this.screen,'uPixel');
     this.screenDepth=gl.getUniformLocation(this.screen,'uDepth');
     this.screenFocus=gl.getUniformLocation(this.screen,'uFocus');
