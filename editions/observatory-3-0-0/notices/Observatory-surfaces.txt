@@ -1,0 +1,15 @@
+MONUMENTAL STREAMS • PHASE 3
+Observatory optical surface sources
+
+cloud-relief.webp
+NASA/JPL/Space Science Institute. Cassini's Best Maps of Jupiter (Cylindrical Map), NASA Photojournal PIA07782, released 2006.
+https://science.nasa.gov/photojournal/cassinis-best-maps-of-jupiter-cylindrical-map/
+https://atmos.nmsu.edu/Jupiter/jupiter.html
+https://www.jpl.nasa.gov/jpl-image-use-policy/
+
+lunar-relief.webp
+NASA's Scientific Visualization Studio. CGI Moon Kit, item 4720. Visualization by Ernie Wright. LRO camera team lunar surface mosaic.
+https://svs.gsfc.nasa.gov/4720/
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+Both maps are adapted from the project's previously collected surface images. AICANFEEL converted their luminance to portable grayscale WebP and uses it as an optical density field for its own fictitious red-and-silver sculpture designs. The published NASA and JPL image-use terms are linked above. NASA and JPL endorsement is neither stated nor implied.
